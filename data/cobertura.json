@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:27:42.959Z",
+ "generated": "2026-12-24T19:47:35.306Z",
  "cidades": [
   {
    "name": "A dos Francos",
@@ -3192,6 +3192,11 @@
    "visiveis": 25
   },
   {
+   "name": "Lavra",
+   "espacos": 25,
+   "visiveis": 25
+  },
+  {
    "name": "Nogueira da Regedoura",
    "espacos": 25,
    "visiveis": 25
@@ -3218,11 +3223,6 @@
   },
   {
    "name": "Guimarães",
-   "espacos": 26,
-   "visiveis": 26
-  },
-  {
-   "name": "Lavra",
    "espacos": 26,
    "visiveis": 26
   },
@@ -3332,6 +3332,11 @@
    "visiveis": 32
   },
   {
+   "name": "Castêlo da Maia",
+   "espacos": 33,
+   "visiveis": 33
+  },
+  {
    "name": "Santa Iria de Azoia",
    "espacos": 33,
    "visiveis": 33
@@ -3343,11 +3348,6 @@
   },
   {
    "name": "Canelas",
-   "espacos": 34,
-   "visiveis": 34
-  },
-  {
-   "name": "Castêlo da Maia",
    "espacos": 34,
    "visiveis": 34
   },
@@ -3482,17 +3482,17 @@
    "visiveis": 45
   },
   {
+   "name": "Moreira",
+   "espacos": 47,
+   "visiveis": 47
+  },
+  {
    "name": "Palmeira",
    "espacos": 47,
    "visiveis": 47
   },
   {
    "name": "Amadora",
-   "espacos": 48,
-   "visiveis": 48
-  },
-  {
-   "name": "Moreira",
    "espacos": 48,
    "visiveis": 48
   },
@@ -3663,18 +3663,18 @@
   },
   {
    "name": "Perafita",
+   "espacos": 72,
+   "visiveis": 72
+  },
+  {
+   "name": "Matosinhos",
    "espacos": 73,
    "visiveis": 73
   },
   {
-   "name": "Matosinhos",
-   "espacos": 74,
-   "visiveis": 74
-  },
-  {
    "name": "Maia",
-   "espacos": 76,
-   "visiveis": 76
+   "espacos": 75,
+   "visiveis": 75
   },
   {
    "name": "Vila Nova de Gaia",
@@ -3698,8 +3698,8 @@
   },
   {
    "name": "Guifões",
-   "espacos": 89,
-   "visiveis": 89
+   "espacos": 88,
+   "visiveis": 88
   },
   {
    "name": "Almada",
@@ -3718,13 +3718,13 @@
   },
   {
    "name": "Senhora da Hora",
-   "espacos": 94,
-   "visiveis": 94
+   "espacos": 93,
+   "visiveis": 93
   },
   {
    "name": "Custóias",
-   "espacos": 97,
-   "visiveis": 97
+   "espacos": 96,
+   "visiveis": 96
   },
   {
    "name": "Lisboa",
@@ -3733,8 +3733,8 @@
   },
   {
    "name": "São Mamede de Infesta",
-   "espacos": 100,
-   "visiveis": 100
+   "espacos": 99,
+   "visiveis": 99
   },
   {
    "name": "Pontinha",
@@ -3742,14 +3742,14 @@
    "visiveis": 101
   },
   {
-   "name": "Prior Velho",
+   "name": "Leça do Balio",
    "espacos": 102,
    "visiveis": 102
   },
   {
-   "name": "Leça do Balio",
-   "espacos": 103,
-   "visiveis": 103
+   "name": "Prior Velho",
+   "espacos": 102,
+   "visiveis": 102
   },
   {
    "name": "Odivelas",
