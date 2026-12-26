@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T19:19:11.227Z",
+ "generated": "2026-12-26T10:53:39.894Z",
  "cidades": [
   {
    "name": "A dos Francos",
@@ -3177,11 +3177,6 @@
    "visiveis": 24
   },
   {
-   "name": "Vila do Coronado",
-   "espacos": 24,
-   "visiveis": 24
-  },
-  {
    "name": "Vila Nova de Anha",
    "espacos": 24,
    "visiveis": 24
@@ -3192,12 +3187,12 @@
    "visiveis": 25
   },
   {
-   "name": "Lavra",
+   "name": "Nogueira da Regedoura",
    "espacos": 25,
    "visiveis": 25
   },
   {
-   "name": "Nogueira da Regedoura",
+   "name": "Vila do Coronado",
    "espacos": 25,
    "visiveis": 25
   },
@@ -3248,6 +3243,11 @@
   },
   {
    "name": "Cascais",
+   "espacos": 27,
+   "visiveis": 27
+  },
+  {
+   "name": "Lavra",
    "espacos": 27,
    "visiveis": 27
   },
@@ -3332,11 +3332,6 @@
    "visiveis": 32
   },
   {
-   "name": "Castêlo da Maia",
-   "espacos": 33,
-   "visiveis": 33
-  },
-  {
    "name": "Santa Iria de Azoia",
    "espacos": 33,
    "visiveis": 33
@@ -3363,6 +3358,11 @@
   },
   {
    "name": "Avintes",
+   "espacos": 35,
+   "visiveis": 35
+  },
+  {
+   "name": "Castêlo da Maia",
    "espacos": 35,
    "visiveis": 35
   },
@@ -3482,11 +3482,6 @@
    "visiveis": 45
   },
   {
-   "name": "Moreira",
-   "espacos": 47,
-   "visiveis": 47
-  },
-  {
    "name": "Palmeira",
    "espacos": 47,
    "visiveis": 47
@@ -3503,6 +3498,11 @@
   },
   {
    "name": "Charneca de Caparica",
+   "espacos": 49,
+   "visiveis": 49
+  },
+  {
+   "name": "Moreira",
    "espacos": 49,
    "visiveis": 49
   },
@@ -3587,22 +3587,12 @@
    "visiveis": 57
   },
   {
-   "name": "Cumieira",
-   "espacos": 58,
-   "visiveis": 58
-  },
-  {
    "name": "Famões",
    "espacos": 59,
    "visiveis": 59
   },
   {
-   "name": "Mouçós",
-   "espacos": 60,
-   "visiveis": 60
-  },
-  {
-   "name": "Vila Real",
+   "name": "Cumieira",
    "espacos": 60,
    "visiveis": 60
   },
@@ -3622,7 +3612,17 @@
    "visiveis": 62
   },
   {
+   "name": "Mouçós",
+   "espacos": 62,
+   "visiveis": 62
+  },
+  {
    "name": "Ramada",
+   "espacos": 62,
+   "visiveis": 62
+  },
+  {
+   "name": "Vila Real",
    "espacos": 62,
    "visiveis": 62
   },
@@ -3662,24 +3662,24 @@
    "visiveis": 71
   },
   {
-   "name": "Perafita",
-   "espacos": 72,
-   "visiveis": 72
-  },
-  {
    "name": "Matosinhos",
-   "espacos": 73,
-   "visiveis": 73
+   "espacos": 74,
+   "visiveis": 74
   },
   {
-   "name": "Maia",
-   "espacos": 75,
-   "visiveis": 75
+   "name": "Perafita",
+   "espacos": 74,
+   "visiveis": 74
   },
   {
    "name": "Vila Nova de Gaia",
    "espacos": 76,
    "visiveis": 76
+  },
+  {
+   "name": "Maia",
+   "espacos": 77,
+   "visiveis": 77
   },
   {
    "name": "Sacavém",
@@ -3698,8 +3698,8 @@
   },
   {
    "name": "Guifões",
-   "espacos": 88,
-   "visiveis": 88
+   "espacos": 90,
+   "visiveis": 90
   },
   {
    "name": "Almada",
@@ -3718,21 +3718,16 @@
   },
   {
    "name": "Senhora da Hora",
-   "espacos": 93,
-   "visiveis": 93
+   "espacos": 95,
+   "visiveis": 95
   },
   {
    "name": "Custóias",
-   "espacos": 96,
-   "visiveis": 96
+   "espacos": 98,
+   "visiveis": 98
   },
   {
    "name": "Lisboa",
-   "espacos": 99,
-   "visiveis": 99
-  },
-  {
-   "name": "São Mamede de Infesta",
    "espacos": 99,
    "visiveis": 99
   },
@@ -3742,14 +3737,19 @@
    "visiveis": 101
   },
   {
-   "name": "Leça do Balio",
-   "espacos": 102,
-   "visiveis": 102
+   "name": "São Mamede de Infesta",
+   "espacos": 101,
+   "visiveis": 101
   },
   {
    "name": "Prior Velho",
    "espacos": 102,
    "visiveis": 102
+  },
+  {
+   "name": "Leça do Balio",
+   "espacos": 104,
+   "visiveis": 104
   },
   {
    "name": "Odivelas",
