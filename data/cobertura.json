@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:19:17.293Z",
+ "generated": "2026-12-31T20:41:21.435Z",
  "cidades": [
   {
    "name": "A dos Francos",
@@ -218,6 +218,11 @@
   },
   {
    "name": "Cabeceiras de Basto",
+   "espacos": 0,
+   "visiveis": 0
+  },
+  {
+   "name": "Calheta",
    "espacos": 0,
    "visiveis": 0
   },
@@ -673,11 +678,6 @@
   },
   {
    "name": "Oleiros",
-   "espacos": 0,
-   "visiveis": 0
-  },
-  {
-   "name": "Olival",
    "espacos": 0,
    "visiveis": 0
   },
@@ -1257,11 +1257,6 @@
    "visiveis": 1
   },
   {
-   "name": "Calheta",
-   "espacos": 1,
-   "visiveis": 1
-  },
-  {
    "name": "Campo Maior",
    "espacos": 1,
    "visiveis": 1
@@ -1378,11 +1373,6 @@
   },
   {
    "name": "Luz",
-   "espacos": 1,
-   "visiveis": 1
-  },
-  {
-   "name": "Madalena",
    "espacos": 1,
    "visiveis": 1
   },
@@ -2027,11 +2017,6 @@
    "visiveis": 3
   },
   {
-   "name": "Nogueira do Cravo",
-   "espacos": 3,
-   "visiveis": 3
-  },
-  {
    "name": "Olhão",
    "espacos": 3,
    "visiveis": 3
@@ -2197,6 +2182,11 @@
    "visiveis": 4
   },
   {
+   "name": "Lagoa",
+   "espacos": 4,
+   "visiveis": 4
+  },
+  {
    "name": "Lamego",
    "espacos": 4,
    "visiveis": 4
@@ -2242,11 +2232,6 @@
    "visiveis": 4
   },
   {
-   "name": "Recarei",
-   "espacos": 4,
-   "visiveis": 4
-  },
-  {
    "name": "Santa Luzia",
    "espacos": 4,
    "visiveis": 4
@@ -2278,11 +2263,6 @@
   },
   {
    "name": "Senhora Aparecida",
-   "espacos": 4,
-   "visiveis": 4
-  },
-  {
-   "name": "Sobreira",
    "espacos": 4,
    "visiveis": 4
   },
@@ -2363,11 +2343,6 @@
   },
   {
    "name": "Freamunde",
-   "espacos": 5,
-   "visiveis": 5
-  },
-  {
-   "name": "Gandra",
    "espacos": 5,
    "visiveis": 5
   },
@@ -2487,7 +2462,17 @@
    "visiveis": 6
   },
   {
+   "name": "Recarei",
+   "espacos": 6,
+   "visiveis": 6
+  },
+  {
    "name": "Sandim",
+   "espacos": 6,
+   "visiveis": 6
+  },
+  {
+   "name": "Sobreira",
    "espacos": 6,
    "visiveis": 6
   },
@@ -2538,6 +2523,11 @@
   },
   {
    "name": "Frazão",
+   "espacos": 7,
+   "visiveis": 7
+  },
+  {
+   "name": "Gandra",
    "espacos": 7,
    "visiveis": 7
   },
@@ -2702,6 +2692,11 @@
    "visiveis": 10
   },
   {
+   "name": "Olival",
+   "espacos": 10,
+   "visiveis": 10
+  },
+  {
    "name": "Pinhal Novo",
    "espacos": 10,
    "visiveis": 10
@@ -2747,11 +2742,6 @@
    "visiveis": 11
   },
   {
-   "name": "Lagoa",
-   "espacos": 11,
-   "visiveis": 11
-  },
-  {
    "name": "Leiria",
    "espacos": 11,
    "visiveis": 11
@@ -2782,17 +2772,7 @@
    "visiveis": 12
   },
   {
-   "name": "Baltar",
-   "espacos": 12,
-   "visiveis": 12
-  },
-  {
    "name": "Beja",
-   "espacos": 12,
-   "visiveis": 12
-  },
-  {
-   "name": "Cete",
    "espacos": 12,
    "visiveis": 12
   },
@@ -2803,11 +2783,6 @@
   },
   {
    "name": "Ponta Delgada",
-   "espacos": 12,
-   "visiveis": 12
-  },
-  {
-   "name": "Rebordosa",
    "espacos": 12,
    "visiveis": 12
   },
@@ -2827,32 +2802,12 @@
    "visiveis": 12
   },
   {
-   "name": "Vilela",
-   "espacos": 12,
-   "visiveis": 12
-  },
-  {
    "name": "Alvarães",
    "espacos": 13,
    "visiveis": 13
   },
   {
    "name": "Faro",
-   "espacos": 13,
-   "visiveis": 13
-  },
-  {
-   "name": "Paço de Sousa",
-   "espacos": 13,
-   "visiveis": 13
-  },
-  {
-   "name": "Paredes",
-   "espacos": 13,
-   "visiveis": 13
-  },
-  {
-   "name": "Penafiel",
    "espacos": 13,
    "visiveis": 13
   },
@@ -2867,6 +2822,11 @@
    "visiveis": 13
   },
   {
+   "name": "Baltar",
+   "espacos": 14,
+   "visiveis": 14
+  },
+  {
    "name": "Barroselas",
    "espacos": 14,
    "visiveis": 14
@@ -2877,7 +2837,17 @@
    "visiveis": 14
   },
   {
+   "name": "Cete",
+   "espacos": 14,
+   "visiveis": 14
+  },
+  {
    "name": "Chaves",
+   "espacos": 14,
+   "visiveis": 14
+  },
+  {
+   "name": "Rebordosa",
    "espacos": 14,
    "visiveis": 14
   },
@@ -2902,12 +2872,12 @@
    "visiveis": 14
   },
   {
-   "name": "Sobrosa",
+   "name": "Vila de Punhe",
    "espacos": 14,
    "visiveis": 14
   },
   {
-   "name": "Vila de Punhe",
+   "name": "Vilela",
    "espacos": 14,
    "visiveis": 14
   },
@@ -2937,6 +2907,21 @@
    "visiveis": 15
   },
   {
+   "name": "Paço de Sousa",
+   "espacos": 15,
+   "visiveis": 15
+  },
+  {
+   "name": "Paredes",
+   "espacos": 15,
+   "visiveis": 15
+  },
+  {
+   "name": "Penafiel",
+   "espacos": 15,
+   "visiveis": 15
+  },
+  {
    "name": "Póvoa de Varzim",
    "espacos": 15,
    "visiveis": 15
@@ -2962,6 +2947,11 @@
    "visiveis": 16
   },
   {
+   "name": "Sobrosa",
+   "espacos": 16,
+   "visiveis": 16
+  },
+  {
    "name": "Vagos",
    "espacos": 16,
    "visiveis": 16
@@ -2978,6 +2968,11 @@
   },
   {
    "name": "Coimbra",
+   "espacos": 17,
+   "visiveis": 17
+  },
+  {
+   "name": "Nogueira do Cravo",
    "espacos": 17,
    "visiveis": 17
   },
@@ -3583,6 +3578,11 @@
   },
   {
    "name": "Amora",
+   "espacos": 57,
+   "visiveis": 57
+  },
+  {
+   "name": "Madalena",
    "espacos": 57,
    "visiveis": 57
   },
