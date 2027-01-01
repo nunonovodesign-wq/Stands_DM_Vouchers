@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:17:34.370Z",
+ "generated": "2027-01-01T20:40:20.076Z",
  "cidades": [
   {
    "name": "A dos Francos",
@@ -1187,6 +1187,11 @@
    "visiveis": 0
   },
   {
+   "name": "Abrantes",
+   "espacos": 1,
+   "visiveis": 1
+  },
+  {
    "name": "Águeda",
    "espacos": 1,
    "visiveis": 1
@@ -1607,6 +1612,11 @@
    "visiveis": 1
   },
   {
+   "name": "Tramagal",
+   "espacos": 1,
+   "visiveis": 1
+  },
+  {
    "name": "Troviscal",
    "espacos": 1,
    "visiveis": 1
@@ -1675,11 +1685,6 @@
    "name": "Vilarandelo",
    "espacos": 1,
    "visiveis": 1
-  },
-  {
-   "name": "Abrantes",
-   "espacos": 2,
-   "visiveis": 2
   },
   {
    "name": "Albufeira",
@@ -1868,11 +1873,6 @@
   },
   {
    "name": "Tocha",
-   "espacos": 2,
-   "visiveis": 2
-  },
-  {
-   "name": "Tramagal",
    "espacos": 2,
    "visiveis": 2
   },
