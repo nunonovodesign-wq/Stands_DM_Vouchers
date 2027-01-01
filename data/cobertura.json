@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:41:21.435Z",
+ "generated": "2027-01-01T12:17:34.370Z",
  "cidades": [
   {
    "name": "A dos Francos",
@@ -218,11 +218,6 @@
   },
   {
    "name": "Cabeceiras de Basto",
-   "espacos": 0,
-   "visiveis": 0
-  },
-  {
-   "name": "Calheta",
    "espacos": 0,
    "visiveis": 0
   },
@@ -678,6 +673,11 @@
   },
   {
    "name": "Oleiros",
+   "espacos": 0,
+   "visiveis": 0
+  },
+  {
+   "name": "Olival",
    "espacos": 0,
    "visiveis": 0
   },
@@ -1257,6 +1257,11 @@
    "visiveis": 1
   },
   {
+   "name": "Calheta",
+   "espacos": 1,
+   "visiveis": 1
+  },
+  {
    "name": "Campo Maior",
    "espacos": 1,
    "visiveis": 1
@@ -1373,6 +1378,11 @@
   },
   {
    "name": "Luz",
+   "espacos": 1,
+   "visiveis": 1
+  },
+  {
+   "name": "Madalena",
    "espacos": 1,
    "visiveis": 1
   },
@@ -2017,6 +2027,11 @@
    "visiveis": 3
   },
   {
+   "name": "Nogueira do Cravo",
+   "espacos": 3,
+   "visiveis": 3
+  },
+  {
    "name": "Olhão",
    "espacos": 3,
    "visiveis": 3
@@ -2178,11 +2193,6 @@
   },
   {
    "name": "Fontes",
-   "espacos": 4,
-   "visiveis": 4
-  },
-  {
-   "name": "Lagoa",
    "espacos": 4,
    "visiveis": 4
   },
@@ -2692,11 +2702,6 @@
    "visiveis": 10
   },
   {
-   "name": "Olival",
-   "espacos": 10,
-   "visiveis": 10
-  },
-  {
    "name": "Pinhal Novo",
    "espacos": 10,
    "visiveis": 10
@@ -2738,6 +2743,11 @@
   },
   {
    "name": "Castelo do Neiva",
+   "espacos": 11,
+   "visiveis": 11
+  },
+  {
+   "name": "Lagoa",
    "espacos": 11,
    "visiveis": 11
   },
@@ -2968,11 +2978,6 @@
   },
   {
    "name": "Coimbra",
-   "espacos": 17,
-   "visiveis": 17
-  },
-  {
-   "name": "Nogueira do Cravo",
    "espacos": 17,
    "visiveis": 17
   },
@@ -3578,11 +3583,6 @@
   },
   {
    "name": "Amora",
-   "espacos": 57,
-   "visiveis": 57
-  },
-  {
-   "name": "Madalena",
    "espacos": 57,
    "visiveis": 57
   },
